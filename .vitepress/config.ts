@@ -14,7 +14,7 @@ export default defineConfig({
   ],
 
   /* 排除非文档文件 */
-  srcExclude: ['**/CLAUDE.md', '**/README.md'],
+  srcExclude: ['**/AGENTS.md', '**/README.md'],
 
   /* 始终使用深色主题 */
   appearance: 'dark',
